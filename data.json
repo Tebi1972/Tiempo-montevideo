@@ -1,5 +1,5 @@
 {
-  "updated": "29/11/2026 16:20",
+  "updated": "29/11/2026 16:47",
   "current": {
     "temperature": 31.1,
     "station": "Prado",
@@ -23,12 +23,12 @@
     "homepage_says_active": true,
     "source": "inumet_sources_out_of_sync",
     "source_timestamp": "2026-11-20T21:00:00-03:00",
-    "source_age_hours": 211.34,
+    "source_age_hours": 211.79,
     "message": "INUMET informa una advertencia vigente, pero la fuente estructurada de zonas aún no entrega datos vigentes."
   },
   "alert_check": {
     "ok": false,
-    "checked_at": "2026-11-29T16:20-03:00"
+    "checked_at": "2026-11-29T16:47-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -406,7 +406,7 @@
       "forecast_zone": "PE"
     },
     "rocha": {
-      "temperature": 31.4,
+      "temperature": 30.6,
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
       "latitude": -34.4936,
@@ -415,23 +415,21 @@
       "condition": "sunny",
       "condition_time": "2026-11-29T19:00:00Z",
       "condition_source": "observed_synop",
-      "present_weather": null,
-      "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
+      "present_weather": 2,
+      "cloud_amount": "an",
       "cloud_types": [
-        "CUMULUS HUMILIS OR CUMULUS FRACTUS OTHER THAN OF BAD WEATHER,* OR BOTH",
-        "NO CM CLOUDS",
-        "CIRRUS FIBRATUS, SOMETIMES UNCINUS, NOT PROGRESSIVELY INVADING THE SKY"
+        "1ci6000"
       ],
-      "wind_speed_kmh": 17.0,
-      "wind_direction_deg": 85.0,
-      "visibility_km": null,
-      "humidity": 34.0,
+      "wind_speed_kmh": 20.0,
+      "wind_direction_deg": 60.0,
+      "visibility_km": 20.0,
+      "humidity": 35.0,
       "pressure_hpa": 1016.2,
-      "dewpoint_c": 13.9,
-      "feels_like_c": 29.2,
+      "dewpoint_c": 13.2,
+      "feels_like_c": 27.8,
       "precipitation_recent_mm": 0.0,
       "observation_source": "inumet_dynamic",
-      "dynamic_station_id": 590,
+      "dynamic_station_id": 236,
       "forecast_zone": "E"
     },
     "salto": {
