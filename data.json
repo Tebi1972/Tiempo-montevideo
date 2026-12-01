@@ -18,17 +18,44 @@
     "feels_like_c": 26.8
   },
   "alert": {
-    "active": false,
-    "data_unavailable": true,
+    "active": true,
+    "level": "amarilla",
+    "phenomenon": "Tormentas puntualmente fuertes",
+    "probability": "> 75%",
+    "start": "2026-12-01 09:00",
+    "end": "2026-12-01 11:00",
+    "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
+    "zones": "Artigas(Todo el departamento), Paysandú : Beisso, Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Guichón, Lorenzo Geyres, Merinos, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta, Bellaco, Gartental, General Borges, Menafra, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Salto : Albisu, Arapey, Belén, Biassini, Campo de Todos, Cayetano, Cerro de Vera, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Puntas de Valentín, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo, Termas del Arapey y Termas del Daymán.",
+    "warnings": [
+      {
+        "level": "amarilla",
+        "phenomenon": "Tormentas puntualmente fuertes",
+        "probability": "> 75%",
+        "start": "2026-12-01 09:00",
+        "end": "2026-12-01 11:00",
+        "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
+        "zones": "Artigas(Todo el departamento), Paysandú : Beisso, Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Guichón, Lorenzo Geyres, Merinos, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta, Bellaco, Gartental, General Borges, Menafra, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Salto : Albisu, Arapey, Belén, Biassini, Campo de Todos, Cayetano, Cerro de Vera, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Puntas de Valentín, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo, Termas del Arapey y Termas del Daymán.",
+        "risk": {
+          "riesgoViento": 1,
+          "riesgoLluvia": 2,
+          "riesgoTormenta": 2,
+          "riesgoVisibilidad": 1,
+          "riesgoCalor": 1,
+          "riesgoFrio": 1
+        }
+      }
+    ],
+    "updated": "2026-12-01 08:30",
+    "pdf": "adv1796124733332.pdf",
+    "source": "inumet_alerta_object_v4",
+    "source_timestamp": "2026-12-01T09:00:00-03:00",
+    "source_age_hours": 0.23,
     "homepage_says_active": true,
-    "source": "inumet_sources_out_of_sync",
-    "source_timestamp": "2026-11-20T21:00:00-03:00",
-    "source_age_hours": 251.34,
-    "message": "INUMET informa una advertencia vigente, pero la fuente estructurada de zonas aún no entrega datos vigentes."
+    "data_unavailable": false
   },
   "alert_check": {
-    "ok": false,
-    "checked_at": "2026-12-01T08:20-03:00"
+    "ok": true,
+    "checked_at": "2026-12-01T09:13-03:00"
   },
   "locations": {
     "montevideo_prado": {
