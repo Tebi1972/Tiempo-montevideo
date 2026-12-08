@@ -21,11 +21,11 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-07T07:15:00-03:00",
-    "source_age_hours": 16.09
+    "source_age_hours": 16.94
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-07T23:20-03:00"
+    "checked_at": "2026-12-08T00:11-03:00"
   },
   "locations": {
     "montevideo_prado": {
