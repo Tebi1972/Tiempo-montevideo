@@ -1,5 +1,5 @@
 {
-  "updated": "08/12/2026 22:20",
+  "updated": "08/12/2026 22:34",
   "current": {
     "temperature": 22.8,
     "station": "Prado",
@@ -23,11 +23,11 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-08T18:30:00-03:00",
-    "source_age_hours": 3.84
+    "source_age_hours": 4.08
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-08T22:20-03:00"
+    "checked_at": "2026-12-08T22:34-03:00"
   },
   "locations": {
     "montevideo_prado": {
