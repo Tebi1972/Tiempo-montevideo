@@ -3322,32 +3322,24 @@ async function tiempoLeerFuente(url) {
     return data;
   } finally { clearTimeout(timeout); }
 }
-function tiempoFechaChequeoAlerta(data) {
-  const t = Date.parse(data?.alert_check?.checked_at || "");
-  return Number.isFinite(t) ? t : -Infinity;
-}
-function tiempoCombinarAlertas(base, opciones) {
-  const verificadas = opciones.filter(o => o.data?.alert_check?.ok === true &&
-    o.data?.alert && o.data.alert.data_unavailable !== true &&
-    Number.isFinite(tiempoFechaChequeoAlerta(o.data)));
-  verificadas.sort((a,b) => tiempoFechaChequeoAlerta(b.data) - tiempoFechaChequeoAlerta(a.data));
-  const elegida = verificadas[0]?.data;
-  if (!elegida || tiempoFechaChequeoAlerta(elegida) < tiempoFechaChequeoAlerta(base)) return base;
-  return {...base, alert:elegida.alert, alert_check:elegida.alert_check};
-}
 async function tiempoObtenerDatos() {
-  const resultados = await Promise.allSettled([
-    tiempoLeerFuente("data.json?v="+Date.now()),
-    tiempoLeerFuente(TIEMPO_BACKUP_URL+"?v="+Date.now())
-  ]);
-  const opciones = resultados.flatMap((r,i) => r.status === "fulfilled"
-    ? [{data:r.value,fuente:i === 0 ? "GitHub" : "Cloudflare"}] : []);
+  let principal = null, respaldo = null;
+  try {
+    principal = await tiempoLeerFuente("data.json?v="+Date.now());
+    if (tiempoDatosRecientes(principal))
+      return {data:principal,fuente:"GitHub",antiguos:false};
+  } catch (error) { console.warn("Fuente principal:",error); }
+  try {
+    respaldo = await tiempoLeerFuente(TIEMPO_BACKUP_URL+"?v="+Date.now());
+  } catch (error) { console.warn("Respaldo Cloudflare:",error); }
+  const opciones = [
+    ...(principal ? [{data:principal,fuente:"GitHub"}] : []),
+    ...(respaldo ? [{data:respaldo,fuente:"Cloudflare"}] : [])
+  ];
   if (!opciones.length) throw new Error("No hay datos disponibles en GitHub ni Cloudflare");
-  const principal = opciones.find(o => o.fuente === "GitHub");
   opciones.sort((a,b)=>tiempoFechaObservacion(b.data)-tiempoFechaObservacion(a.data) ||
     tiempoFechaActualizacion(b.data)-tiempoFechaActualizacion(a.data));
-  const base = principal && tiempoDatosRecientes(principal.data) ? principal : opciones[0];
-  return {...base,data:tiempoCombinarAlertas(base.data, opciones),antiguos:!tiempoDatosRecientes(base.data)};
+  return {...opciones[0],antiguos:!tiempoDatosRecientes(opciones[0].data)};
 }
 function tiempoMostrarFuente(fuente, antiguos) {
   const updated = document.getElementById("updated");
