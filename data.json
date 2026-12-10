@@ -49,13 +49,13 @@
     "pdf": "adv1796869174858.pdf",
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-10T01:00:00-03:00",
-    "source_age_hours": -0.66,
+    "source_age_hours": -0.27,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-10T00:20-03:00"
+    "checked_at": "2026-12-10T00:43-03:00"
   },
   "locations": {
     "montevideo_prado": {
