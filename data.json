@@ -22,19 +22,19 @@
     "level": "amarilla",
     "phenomenon": "Tormentas fuertes",
     "probability": "> 75%",
-    "start": "2026-12-18 16:45",
-    "end": "2026-12-18 18:45",
+    "start": "2026-12-18 18:00",
+    "end": "2026-12-18 20:00",
     "description": "El área será afectada por tormentas fuertes.\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica",
-    "zones": "Canelones : Aguas Corrientes, Barros Blancos, Camino del Andaluz y Ruta 84, Canelones, Empalme Olmos, Estación Atlántida, Estación Pedrera, Joaquín Suárez, Juanicó, La Paz, Las Piedras, Las Toscas, Los Cerrillos, Migues, Montes, Pando, Progreso, Ruta 74, San Antonio, San Bautista, San Jacinto, San Ramón, Santa Lucía, Santa Rosa, Sauce, Soca, Tala, Toledo, Villa Crespo y San Andrés, Villa Felicidad y Villa San José.Florida : 25 de Agosto, 25 de Mayo, Cardal, Chamizo, Florida, Fray Marcos, Independencia, Mendoza y Mendoza Chico.Lavalleja : Blanes Viale, Estación Solís, Gaetán, La Coronilla, Minas, San Francisco de las Sierras, Solís de Mataojo, Villa Serrana y Villa del Rosario.Maldonado : El Edén y Nueva Carrara.San José : Capurro, Juan Soler, Libertad, Puntas de Valdez, Rafael Perazza, Rodríguez, San José de Mayo y Villa María.",
+    "zones": "Canelones(Todo el departamento), Colonia : Colonia Valdense, Colonia del Sacramento, El Semillero, Estanzuela, Juan Lacaze, La Paz, Los Pinos, Nueva Helvecia, Rosario, Santa Ana y Tarariras.Florida : 25 de Agosto, 25 de Mayo, Cardal, Casupa, Chamizo, Florida, Fray Marcos, Independencia, Mendoza, Mendoza Chico, Reboledo y San Gabriel.Lavalleja : Blanes Viale, Estación Solís, Gaetán, La Coronilla, Minas, San Francisco de las Sierras, Solís de Mataojo, Villa Serrana y Villa del Rosario.Maldonado : Aiguá, Balneario Buenos Aires, Bella Vista, Canteras de Marelli, Cerro Pelado, Cerros Azules, El Chorro, El Edén, El Tesoro, Gerona, Gregorio Aznárez, José Ignacio, La Barra, La Capuera, Las Flores, Maldonado, Manantiales, Nueva Carrara, Ocean Park, Pan de Azúcar, Parque Medina, Piriápolis, Playa Grande, Playa Hermosa, Playa Verde, Pueblo Solís, Punta Ballena, Punta Colorada, Punta Negra, Punta del Este, San Carlos y Sauce de Portezuelo.Montevideo(Todo el departamento), Rocha : 19 de Abril, Arachania, Barra de Valizas, Cabo Polonio, La Paloma, La Pedrera, Puente Valizas, Puerto de los Botes y Rocha.San José : Capurro, Ciudad del Plata, Ecilda Paullier, Juan Soler, Kiyú-Ordeig, Libertad, Mal Abrigo, Puntas de Valdez, Rafael Perazza, Rodríguez, San José de Mayo y Villa María.",
     "warnings": [
       {
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-18 16:45",
-        "end": "2026-12-18 18:45",
+        "start": "2026-12-18 18:00",
+        "end": "2026-12-18 20:00",
         "description": "El área será afectada por tormentas fuertes.\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica",
-        "zones": "Canelones : Aguas Corrientes, Barros Blancos, Camino del Andaluz y Ruta 84, Canelones, Empalme Olmos, Estación Atlántida, Estación Pedrera, Joaquín Suárez, Juanicó, La Paz, Las Piedras, Las Toscas, Los Cerrillos, Migues, Montes, Pando, Progreso, Ruta 74, San Antonio, San Bautista, San Jacinto, San Ramón, Santa Lucía, Santa Rosa, Sauce, Soca, Tala, Toledo, Villa Crespo y San Andrés, Villa Felicidad y Villa San José.Florida : 25 de Agosto, 25 de Mayo, Cardal, Chamizo, Florida, Fray Marcos, Independencia, Mendoza y Mendoza Chico.Lavalleja : Blanes Viale, Estación Solís, Gaetán, La Coronilla, Minas, San Francisco de las Sierras, Solís de Mataojo, Villa Serrana y Villa del Rosario.Maldonado : El Edén y Nueva Carrara.San José : Capurro, Juan Soler, Libertad, Puntas de Valdez, Rafael Perazza, Rodríguez, San José de Mayo y Villa María.",
+        "zones": "Canelones(Todo el departamento), Colonia : Colonia Valdense, Colonia del Sacramento, El Semillero, Estanzuela, Juan Lacaze, La Paz, Los Pinos, Nueva Helvecia, Rosario, Santa Ana y Tarariras.Florida : 25 de Agosto, 25 de Mayo, Cardal, Casupa, Chamizo, Florida, Fray Marcos, Independencia, Mendoza, Mendoza Chico, Reboledo y San Gabriel.Lavalleja : Blanes Viale, Estación Solís, Gaetán, La Coronilla, Minas, San Francisco de las Sierras, Solís de Mataojo, Villa Serrana y Villa del Rosario.Maldonado : Aiguá, Balneario Buenos Aires, Bella Vista, Canteras de Marelli, Cerro Pelado, Cerros Azules, El Chorro, El Edén, El Tesoro, Gerona, Gregorio Aznárez, José Ignacio, La Barra, La Capuera, Las Flores, Maldonado, Manantiales, Nueva Carrara, Ocean Park, Pan de Azúcar, Parque Medina, Piriápolis, Playa Grande, Playa Hermosa, Playa Verde, Pueblo Solís, Punta Ballena, Punta Colorada, Punta Negra, Punta del Este, San Carlos y Sauce de Portezuelo.Montevideo(Todo el departamento), Rocha : 19 de Abril, Arachania, Barra de Valizas, Cabo Polonio, La Paloma, La Pedrera, Puente Valizas, Puerto de los Botes y Rocha.San José : Capurro, Ciudad del Plata, Ecilda Paullier, Juan Soler, Kiyú-Ordeig, Libertad, Mal Abrigo, Puntas de Valdez, Rafael Perazza, Rodríguez, San José de Mayo y Villa María.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -45,17 +45,17 @@
         }
       }
     ],
-    "updated": "2026-12-18 16:44",
-    "pdf": "adv1797623389789.pdf",
+    "updated": "2026-12-18 17:50",
+    "pdf": "adv1797627223666.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-18T16:45:00-03:00",
-    "source_age_hours": 0.59,
+    "source_timestamp": "2026-12-18T18:00:00-03:00",
+    "source_age_hours": 0.14,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-18T17:20-03:00"
+    "checked_at": "2026-12-18T18:08-03:00"
   },
   "locations": {
     "montevideo_prado": {
