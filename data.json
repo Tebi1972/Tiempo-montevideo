@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 11:20",
+  "updated": "19/12/2026 12:17",
   "current": {
     "temperature": 25.4,
     "station": "Prado",
@@ -23,11 +23,11 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-18T21:35:00-03:00",
-    "source_age_hours": 13.76
+    "source_age_hours": 14.72
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-19T11:20-03:00"
+    "checked_at": "2026-12-19T12:17-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -52,7 +52,7 @@
       "pressure_hpa": 1012.7,
       "dewpoint_c": 17.8,
       "feels_like_c": 26.8,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 211,
       "forecast_zone": "M"
@@ -106,7 +106,7 @@
       "pressure_hpa": 1009.1,
       "dewpoint_c": 22.2,
       "feels_like_c": 29.5,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 16,
       "forecast_zone": "NW"
@@ -158,7 +158,7 @@
       "pressure_hpa": 1011.9,
       "dewpoint_c": 20.4,
       "feels_like_c": 24.5,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 66,
       "forecast_zone": "SO"
@@ -185,7 +185,7 @@
       "pressure_hpa": 1011.9,
       "dewpoint_c": 18.1,
       "feels_like_c": 28.8,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 96,
       "forecast_zone": "C"
@@ -212,7 +212,7 @@
       "pressure_hpa": 1012.8,
       "dewpoint_c": 19.7,
       "feels_like_c": 27.2,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 110,
       "forecast_zone": "C"
@@ -239,7 +239,7 @@
       "pressure_hpa": 1013.0,
       "dewpoint_c": 20.3,
       "feels_like_c": 28.7,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 138,
       "forecast_zone": "E"
@@ -291,7 +291,7 @@
       "pressure_hpa": 1013.1,
       "dewpoint_c": 17.5,
       "feels_like_c": 25.3,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 159,
       "forecast_zone": "M"
@@ -318,7 +318,7 @@
       "pressure_hpa": 1011.3,
       "dewpoint_c": 19.8,
       "feels_like_c": 29.1,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 160,
       "forecast_zone": "NE"
@@ -345,7 +345,7 @@
       "pressure_hpa": 1010.6,
       "dewpoint_c": 19.6,
       "feels_like_c": 32.0,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 162,
       "forecast_zone": "SO"
@@ -426,7 +426,7 @@
       "pressure_hpa": 1013.3,
       "dewpoint_c": 19.5,
       "feels_like_c": 25.5,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 236,
       "forecast_zone": "E"
@@ -453,7 +453,7 @@
       "pressure_hpa": 1009.4,
       "dewpoint_c": 19.3,
       "feels_like_c": 30.3,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 239,
       "forecast_zone": "NW"
@@ -557,7 +557,7 @@
       "pressure_hpa": 1009.8,
       "dewpoint_c": 20.8,
       "feels_like_c": 29.0,
-      "precipitation_recent_mm": 0.0,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
       "dynamic_station_id": 1693,
       "forecast_zone": "NE"
@@ -730,16 +730,16 @@
           "date": "Domingo 20",
           "min": "17",
           "max": "30",
-          "morning": "Nuboso, períodos de cubierto. Probables precipitaciones.",
-          "evening": "Nuboso, períodos de cubierto. Probables precipitaciones aisladas.",
+          "morning": "Nuboso a cubierto. Precipitaciones y probables tormentas.",
+          "evening": "Nuboso. Baja probabilidad de precipitaciones.",
           "wind": "NE al E 20-40 km/h, rachas de hasta 50 km/h. E al SE 10-20 km/h. Períodos de variables 0-10 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "19",
-          "max": "28",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
+          "max": "32",
+          "morning": "Nuboso. Neblinas y bancos de niebla.",
           "evening": "Nuboso y cubierto.",
           "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. SE 20-40 km/h",
           "rain": "No indicada"
@@ -771,9 +771,9 @@
           "min": "19",
           "max": "28",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Baja probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Baja probabilidad de precipitaciones",
           "extended": true,
           "weather_code": "4"
         },
@@ -782,9 +782,9 @@
           "min": "19",
           "max": "29",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Baja probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Baja probabilidad de precipitaciones",
           "extended": true,
           "weather_code": "4"
         }
@@ -807,18 +807,18 @@
           "min": "21",
           "max": "32",
           "morning": "Nuboso, períodos de cubierto. Precipitaciones y tormentas.",
-          "evening": "Nuboso, períodos de algo nuboso. Precipitaciones aisladas. Neblinas.",
-          "wind": "NE al sector W 20-40 km/h. Periodoo de variables 10-20 km/h.. SW al SE 10-30 km/h. Períodos de variables 0-10 km/h.",
+          "evening": "Nuboso, períodos de algo nuboso. Precipitaciones aisladas. Mejorando. Neblinas.",
+          "wind": "NE al sector W 20-40 km/h. Periodo de variables 10-20 km/h. SW al SE 10-30 km/h. Períodos de variables 0-10 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "22",
-          "max": "33",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
-          "evening": "Nuboso y cubierto.",
+          "max": "35",
+          "morning": "Nuboso. Neblinas y bancos de niebla.",
+          "evening": "Nuboso y cubierto. Precipitaciones y probables tormentas.",
           "wind": "Sector E 10-30 km/h. NE y N 10-30 km/h.",
-          "rain": "No indicada"
+          "rain": "Precipitaciones"
         },
         {
           "date": "Martes 22",
@@ -847,11 +847,11 @@
           "min": "21",
           "max": "33",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Alta probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "4"
+          "weather_code": "11"
         },
         {
           "date": "Viernes 25",
@@ -862,7 +862,7 @@
           "wind": "—",
           "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         }
       ]
     },
@@ -874,7 +874,7 @@
           "min": "19",
           "max": "32",
           "morning": "Algo nuboso y nuboso. Neblinas y bancos de niebla.",
-          "evening": "Algo nuboso y nuboso. Precipitaciones aisladas.",
+          "evening": "Algo nuboso y nuboso. Probable formación de tormentas aisladas.",
           "wind": "Sector E 10-30 km/h. Sector E 10-30 km/h, rachas de hasta 50 km/h.",
           "rain": "Precipitaciones"
         },
@@ -882,19 +882,19 @@
           "date": "Domingo 20",
           "min": "18",
           "max": "30",
-          "morning": "Nuboso, períodos de cubierto.",
-          "evening": "Nuboso, períodos de algo nuboso. Precipitaciones y tormentas. Neblinas.",
+          "morning": "Nuboso, períodos de cubierto. Probables precipitaciones y tormentas.",
+          "evening": "Nuboso. Precipitaciones aisladas y baja probabilidad de tormentas. Neblinas.",
           "wind": "NE 20-40 km/h, rachas de hasta 50 km/h. Amainando. Sector N al sector S 10-30 km/h. Períodos de variables 0-10 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "20",
-          "max": "32",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
-          "evening": "Nuboso y cubierto.",
+          "max": "34",
+          "morning": "Nuboso. Neblinas y bancos de niebla.",
+          "evening": "Nuboso y cubierto. Probables precipitaciones aisladas.",
           "wind": "Sector E 10-30 km/h. SE al NE 10-30 km/h.",
-          "rain": "No indicada"
+          "rain": "Precipitaciones"
         },
         {
           "date": "Martes 22",
@@ -923,11 +923,11 @@
           "min": "21",
           "max": "31",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Alta probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "4"
+          "weather_code": "11"
         },
         {
           "date": "Viernes 25",
@@ -938,7 +938,7 @@
           "wind": "—",
           "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         }
       ]
     },
@@ -948,7 +948,7 @@
         {
           "date": "Sábado 19",
           "min": "17",
-          "max": "33",
+          "max": "34",
           "morning": "Algo nuboso y nuboso, períodos de claro. Neblinas y bancos de niebla.",
           "evening": "Algo nuboso y nuboso. Probable formación de tormentas aisladas. Ventoso.",
           "wind": "Sector E 10-30 km/h. Sector E 10-40 km/h, rachas de hasta 60 km/h en zonas costeras.",
@@ -958,7 +958,7 @@
           "date": "Domingo 20",
           "min": "19",
           "max": "33",
-          "morning": "Nuboso, períodos de cubierto. Precipitaciones y probables tormentas. Neblinas.",
+          "morning": "Nuboso y cubierto. Precipitaciones y tormentas aisladas. Neblinas.",
           "evening": "Nuboso.",
           "wind": "NE al E 20-40 km/h, rachas de hasta 50 km/h. Amainando al sector E. E al SE 10-30 km/h.",
           "rain": "Precipitaciones"
@@ -966,8 +966,8 @@
         {
           "date": "Lunes 21",
           "min": "20",
-          "max": "32",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
+          "max": "36",
+          "morning": "Nuboso. Neblinas y bancos de niebla.",
           "evening": "Nuboso y cubierto. Precipitaciones y probables tormentas.",
           "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. Sector E 10-40 km/h. Períodos de variables 10-20 km/h.",
           "rain": "Precipitaciones"
@@ -981,18 +981,18 @@
           "wind": "—",
           "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         },
         {
           "date": "Miércoles 23",
           "min": "20",
           "max": "28",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Alta probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "4"
+          "weather_code": "7"
         },
         {
           "date": "Jueves 24",
@@ -1027,26 +1027,26 @@
           "max": "31",
           "morning": "Algo nuboso y nuboso.",
           "evening": "Algo nuboso y nuboso. Probable formación de tormentas aisladas. Ventoso en zonas costeras.",
-          "wind": "Sector E 10-30 km/h, rachas de hasta 40 km/h en zonas costeras. E al NE 10-40 km/h, rachas de hasta 60 km/h.",
+          "wind": "Sector E 10-30 km/h, rachas de hasta 40 km/h en zonas costeras. E al NE 10-40 km/h, rachas de hasta 60 km/h en zonas costeras.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Domingo 20",
           "min": "17",
           "max": "32",
-          "morning": "Nuboso, períodos de cubierto. Precipitaciones y probables tormentas.",
-          "evening": "Nuboso, períodos de cubierto. Probables precipitaciones.",
-          "wind": "NE 20-40 km/h, rachas de hasta 50 km/h. Amainando al E Sector N al sector E 10-30 km/h. Períodos de variables 0-10 km/h.",
+          "morning": "Nuboso y cubierto. Precipitaciones y tormentas.",
+          "evening": "Nuboso. Probables precipitaciones.",
+          "wind": "NE 20-40 km/h, rachas de hasta 50 km/h. Amainando al E NE al SE 10-30 km/h. Períodos de variables 0-10 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "19",
-          "max": "32",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
-          "evening": "Nuboso y cubierto.",
+          "max": "33",
+          "morning": "Nuboso. Neblinas y bancos de niebla.",
+          "evening": "Nuboso y cubierto. Precipitaciones y probables tormentas.",
           "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. Sector E 10-40 km/h.",
-          "rain": "No indicada"
+          "rain": "Precipitaciones"
         },
         {
           "date": "Martes 22",
@@ -1110,17 +1110,17 @@
           "date": "Domingo 20",
           "min": "16",
           "max": "30",
-          "morning": "Nuboso, períodos de cubierto. Neblinas.",
-          "evening": "Nuboso y cubierto, períodos de algo nuboso. Probable formación de tormentas aisladas. Neblinas y bancos de niebla.",
+          "morning": "Nuboso y cubierto. Probables precipitaciones y tormentas. Neblinas.",
+          "evening": "Nuboso y cubierto, períodos de algo nuboso. Precipitaciones y probables tormentas. Mejorando. Nieblas y neblinas.",
           "wind": "NE y E 20-40 km/h, rachas de hasta 50 km/h. Amainando. Sector N al sector S 10-20 km/h. Periodo de variables 0-10 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "18",
-          "max": "31",
-          "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
-          "evening": "Nuboso y cubierto. Neblinas.",
+          "max": "33",
+          "morning": "Nuboso, períodos de cubierto. Neblinas y bancos de niebla.",
+          "evening": "Nuboso. Neblinas.",
           "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. Sector E 10-40 km/h. Períodos de variables 10-20 km/h.",
           "rain": "No indicada"
         },
@@ -1133,18 +1133,18 @@
           "wind": "—",
           "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         },
         {
           "date": "Miércoles 23",
           "min": "15",
           "max": "25",
           "morning": null,
-          "evening": "Probabilidad media de precipitaciones",
+          "evening": "Alta probabilidad de precipitaciones",
           "wind": "—",
-          "rain": "Probabilidad media de precipitaciones",
+          "rain": "Alta probabilidad de precipitaciones",
           "extended": true,
-          "weather_code": "4"
+          "weather_code": "7"
         },
         {
           "date": "Jueves 24",
@@ -1186,17 +1186,17 @@
           "date": "Domingo 20",
           "min": "18",
           "max": "25",
-          "morning": "Nuboso, períodos de cubierto.",
+          "morning": "Nuboso a cubierto. Precipitaciones y probables tormentas.",
           "evening": "Nuboso, períodos de cubierto. Probables precipitaciones aisladas.",
-          "wind": "NE 20-40 km/h, rachas de hasta 50 km/h. Amainando al sector E. NE 10-20 km/h.",
+          "wind": "NE al E 20-40 km/h, rachas de hasta 50 km/h. NE 10-20 km/h.",
           "rain": "Precipitaciones"
         },
         {
           "date": "Lunes 21",
           "min": "19",
           "max": "26",
-          "morning": "Nuboso y cubierto.",
-          "evening": "Nuboso y cubierto.",
+          "morning": "Nuboso.",
+          "evening": "Nuboso.",
           "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. SE al NE 10-40 km/h",
           "rain": "No indicada"
         }
@@ -1217,16 +1217,16 @@
       "date": "Domingo 20",
       "min": "17",
       "max": "30",
-      "morning": "Nuboso, períodos de cubierto. Probables precipitaciones.",
-      "evening": "Nuboso, períodos de cubierto. Probables precipitaciones aisladas.",
+      "morning": "Nuboso a cubierto. Precipitaciones y probables tormentas.",
+      "evening": "Nuboso. Baja probabilidad de precipitaciones.",
       "wind": "NE al E 20-40 km/h, rachas de hasta 50 km/h. E al SE 10-20 km/h. Períodos de variables 0-10 km/h.",
       "rain": "Precipitaciones"
     },
     {
       "date": "Lunes 21",
       "min": "19",
-      "max": "28",
-      "morning": "Nuboso y cubierto. Neblinas y bancos de niebla.",
+      "max": "32",
+      "morning": "Nuboso. Neblinas y bancos de niebla.",
       "evening": "Nuboso y cubierto.",
       "wind": "Sector E 10-30 km/h. Períodos de variables 10-20 km/h. SE 20-40 km/h",
       "rain": "No indicada"
@@ -1258,9 +1258,9 @@
       "min": "19",
       "max": "28",
       "morning": null,
-      "evening": "Probabilidad media de precipitaciones",
+      "evening": "Baja probabilidad de precipitaciones",
       "wind": "—",
-      "rain": "Probabilidad media de precipitaciones",
+      "rain": "Baja probabilidad de precipitaciones",
       "extended": true,
       "weather_code": "4"
     },
@@ -1269,9 +1269,9 @@
       "min": "19",
       "max": "29",
       "morning": null,
-      "evening": "Probabilidad media de precipitaciones",
+      "evening": "Baja probabilidad de precipitaciones",
       "wind": "—",
-      "rain": "Probabilidad media de precipitaciones",
+      "rain": "Baja probabilidad de precipitaciones",
       "extended": true,
       "weather_code": "4"
     }
