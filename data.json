@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 06:20",
+  "updated": "19/12/2026 06:47",
   "current": {
     "temperature": 21.4,
     "station": "Prado",
@@ -23,11 +23,11 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-18T21:35:00-03:00",
-    "source_age_hours": 8.76
+    "source_age_hours": 9.22
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-19T06:20-03:00"
+    "checked_at": "2026-12-19T06:47-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -1075,7 +1075,7 @@
       "days": [
         {
           "date": "Sábado 19",
-          "min": "18",
+          "min": "16",
           "max": "29",
           "morning": "Algo nuboso y nuboso. Neblinas y bancos de niebla.",
           "evening": "Algo nuboso y nuboso, períodos de cubierto. Probables precipitaciones aisladas.",
