@@ -22,19 +22,19 @@
     "level": "amarilla",
     "phenomenon": "Tormentas fuertes",
     "probability": "> 75%",
-    "start": "2026-12-02 02:50",
-    "end": "2026-12-20 05:50",
+    "start": "2026-12-02 04:50",
+    "end": "2026-12-20 07:50",
     "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-    "zones": "Paysandú : Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Lorenzo Geyres, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta.Salto : Albisu, Biassini, Campo de Todos, Colonia 18 de Julio, Colonia Itapebí, Garibaldi, Itapebí, Puntas de Valentín, Rincón de Valentín, Salto, San Antonio y Termas del Daymán.",
+    "zones": "Artigas : Sequeira.Paysandú : Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Lorenzo Geyres, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta.Salto : Albisu, Arapey, Belén, Biassini, Campo de Todos, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Garibaldi, Itapebí, Lluveras, Migliaro, Puntas de Valentín, Rincón de Valentín, Salto, San Antonio, Saucedo, Termas del Arapey y Termas del Daymán.",
     "warnings": [
       {
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-02 02:50",
-        "end": "2026-12-20 05:50",
+        "start": "2026-12-02 04:50",
+        "end": "2026-12-20 07:50",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Paysandú : Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Lorenzo Geyres, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta.Salto : Albisu, Biassini, Campo de Todos, Colonia 18 de Julio, Colonia Itapebí, Garibaldi, Itapebí, Puntas de Valentín, Rincón de Valentín, Salto, San Antonio y Termas del Daymán.",
+        "zones": "Artigas : Sequeira.Paysandú : Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Lorenzo Geyres, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro : Algorta.Salto : Albisu, Arapey, Belén, Biassini, Campo de Todos, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Garibaldi, Itapebí, Lluveras, Migliaro, Puntas de Valentín, Rincón de Valentín, Salto, San Antonio, Saucedo, Termas del Arapey y Termas del Daymán.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -48,10 +48,27 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-20 02:50",
-        "end": "2026-12-20 05:50",
+        "start": "2026-12-20 04:50",
+        "end": "2026-12-20 07:50",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Durazno(Todo el departamento), Flores : Andresito, Ismael Cortinas, Juan José Castro y Trinidad.Florida : Capilla del Sauce, Cerro Chato, Goñi, Nico Pérez y Sarandí Grande.Lavalleja : Illescas y José Batlle y Ordoñez.Río Negro : Grecco y Sarandí de Navarro.Tacuarembó : Cerro Chato, Paso de los Toros, Rincón del Bonete y San Gregorio de Polanco.Treinta y Tres : Cerro Chato.",
+        "zones": "Cerro Largo : Arévalo.Durazno : Aguas Buenas, Blanquillo, La Paloma, Las Palmas y San Jorge.Tacuarembó : Achar, Ansina, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, Curtina, La Hilera, Las Toscas, Pueblo de Barro, Punta de Carretera y San Gregorio de Polanco.",
+        "risk": {
+          "riesgoViento": 1,
+          "riesgoLluvia": 1,
+          "riesgoTormenta": 2,
+          "riesgoVisibilidad": 1,
+          "riesgoCalor": 1,
+          "riesgoFrio": 1
+        }
+      },
+      {
+        "level": "amarilla",
+        "phenomenon": "Tormentas fuertes",
+        "probability": "> 75%",
+        "start": "2026-12-20 04:50",
+        "end": "2026-12-20 07:50",
+        "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
+        "zones": "Colonia : Campana, Carmelo, Cerro Carmelo, Colonia Valdense, Colonia del Sacramento, Conchillas, El Semillero, Estanzuela, Florencio Sánchez, Gil, Juan Lacaze, La Paz, Los Pinos, Miguelete, Nueva Helvecia, Ombúes de Lavalle, Radial Conchillas, Rosario, Santa Ana y Tarariras.San José : Ecilda Paullier y Mal Abrigo.Soriano : Cardona.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -62,17 +79,17 @@
         }
       }
     ],
-    "updated": "2026-12-20 02:50",
-    "pdf": "adv1797745719827.pdf",
+    "updated": "2026-12-20 04:50",
+    "pdf": "adv1797752999654.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-20T02:50:00-03:00",
-    "source_age_hours": 1.63,
+    "source_timestamp": "2026-12-20T04:50:00-03:00",
+    "source_age_hours": 0.27,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-20T04:28-03:00"
+    "checked_at": "2026-12-20T05:06-03:00"
   },
   "locations": {
     "montevideo_prado": {
