@@ -22,19 +22,19 @@
     "level": "naranja",
     "phenomenon": "Tormentas muy fuertes y severas",
     "probability": "> 75%",
-    "start": "2026-12-21 23:00",
-    "end": "2026-12-22 04:00",
+    "start": "2026-12-22 04:00",
+    "end": "2026-12-22 07:00",
     "description": "El área será afectada por tormentas muy fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica",
-    "zones": "Artigas(Todo el departamento), Canelones(Todo el departamento), Cerro Largo : Arévalo, Cerro de las Cuentas, Esperanza, Quebracho, Ramón Trigo, Tres Islas y Tupambaé.Colonia(Todo el departamento), Durazno(Todo el departamento), Flores(Todo el departamento), Florida(Todo el departamento), Lavalleja : Blanes Viale, Estación Solís, Gaetán, Illescas, José Batlle y Ordoñez, La Coronilla, Minas, Polanco Norte, Polanco Sur, San Francisco de las Sierras, Solís de Mataojo, Villa del Rosario y Zapicán.Maldonado : Bella Vista, Cerros Azules, Gregorio Aznárez, Las Flores y Pueblo Solís.Montevideo(Todo el departamento), Paysandú(Todo el departamento), Río Negro(Todo el departamento), Rivera(Todo el departamento), Salto(Todo el departamento), San José(Todo el departamento), Soriano(Todo el departamento), Tacuarembó(Todo el departamento), Treinta y Tres : Cerro Chato, Santa Clara de Olimar y Valentines.",
+    "zones": "Artigas(Todo el departamento), Rivera : Amarillo, Arroyo Blanco, Cerrillada, Cerro Pelado , Cerros de la Calera, La Puente , Lagos del Norte, Masoller, Minas de Corrales, Moirones, Paso Ataques, Paso Hospital, Tranqueras y Vichadero.Salto : Fernández y Sarandí de Arapey.Tacuarembó : Paso del Cerro.",
     "warnings": [
       {
         "level": "naranja",
         "phenomenon": "Tormentas muy fuertes y severas",
         "probability": "> 75%",
-        "start": "2026-12-21 23:00",
-        "end": "2026-12-22 04:00",
+        "start": "2026-12-22 04:00",
+        "end": "2026-12-22 07:00",
         "description": "El área será afectada por tormentas muy fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica",
-        "zones": "Artigas(Todo el departamento), Canelones(Todo el departamento), Cerro Largo : Arévalo, Cerro de las Cuentas, Esperanza, Quebracho, Ramón Trigo, Tres Islas y Tupambaé.Colonia(Todo el departamento), Durazno(Todo el departamento), Flores(Todo el departamento), Florida(Todo el departamento), Lavalleja : Blanes Viale, Estación Solís, Gaetán, Illescas, José Batlle y Ordoñez, La Coronilla, Minas, Polanco Norte, Polanco Sur, San Francisco de las Sierras, Solís de Mataojo, Villa del Rosario y Zapicán.Maldonado : Bella Vista, Cerros Azules, Gregorio Aznárez, Las Flores y Pueblo Solís.Montevideo(Todo el departamento), Paysandú(Todo el departamento), Río Negro(Todo el departamento), Rivera(Todo el departamento), Salto(Todo el departamento), San José(Todo el departamento), Soriano(Todo el departamento), Tacuarembó(Todo el departamento), Treinta y Tres : Cerro Chato, Santa Clara de Olimar y Valentines.",
+        "zones": "Artigas(Todo el departamento), Rivera : Amarillo, Arroyo Blanco, Cerrillada, Cerro Pelado , Cerros de la Calera, La Puente , Lagos del Norte, Masoller, Minas de Corrales, Moirones, Paso Ataques, Paso Hospital, Tranqueras y Vichadero.Salto : Fernández y Sarandí de Arapey.Tacuarembó : Paso del Cerro.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -48,10 +48,10 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-21 23:00",
-        "end": "2026-12-22 04:00",
+        "start": "2026-12-22 04:00",
+        "end": "2026-12-22 07:00",
         "description": "El área será afectada por tormentas(puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica",
-        "zones": "Cerro Largo : Arachania, Arbolito, Barrio Hipodromo, Barrio La Vinchuca, Barrio López Benítez, Bañado de medina, Fraile Muerto, Getulio Vargas, Isidoro Noblía, La Pedrera, Lago Merín, Las Cañas, Melo, Plácido Rosas, Poblado Uruguay, Río Branco y Toledo.Lavalleja : 19 de Junio, Aramendía, Colón, José Pedro Varela, Mariscala, Pirarajá y Villa Serrana.Maldonado : Aiguá, Balneario Buenos Aires, Canteras de Marelli, Cerro Pelado, El Chorro, El Edén, El Tesoro, Gerona, José Ignacio, La Barra, La Capuera, Los Talas, Maldonado, Manantiales, Nueva Carrara, Ocean Park, Pan de Azúcar, Parque Medina, Piriápolis, Playa Grande, Playa Hermosa, Playa Verde, Punta Ballena, Punta Colorada, Punta Negra, Punta del Este, San Carlos y Sauce de Portezuelo.Rocha(Todo el departamento), Treinta y Tres : Arrocera Zapata, Arrozal Treinta y Tres, Ejido de Treinta y Tres, General Enrique Martínez, Isla Patrulla, Maria Albina, Mendizábal, Rincón, Treinta y Tres, Vergara y Villa Sara.",
+        "zones": "Cerro Largo : Arachania, Arbolito, Arévalo, Barrio Hipodromo, Barrio La Vinchuca, Barrio López Benítez, Bañado de medina, Cerro de las Cuentas, Fraile Muerto, Getulio Vargas, Isidoro Noblía, La Pedrera, Lago Merín, Las Cañas, Melo, Plácido Rosas, Poblado Uruguay, Quebracho, Ramón Trigo, Río Branco, Toledo y Tres Islas.Paysandú : Tambores.Rivera : Las Flores.Salto : Albisu, Arapey, Belén, Biassini, Campo de Todos, Cayetano, Cerro de Vera, Colonia 18 de Julio, Colonia Itapebí, Constitución, Garibaldi, Itapebí, Lluveras, Migliaro, Puntas de Valentín, Quintana, Rincón de Valentín, San Antonio, Saucedo y Termas del Arapey.Tacuarembó : Ansina, Arerungua, Balneario Iporá, Caraguata, Cerro Chato, Clara, Curtina, La Hilera, La Pedrera, Las Toscas, Paso Bonilla, Piedra Sola, Pueblo de Arriba, Pueblo de Barro, Punta de Carretera, Sauce de Batoví, Tacuarembó y Tambores.Treinta y Tres : Arrocera Zapata, Arrozal Treinta y Tres, Rincón y Vergara.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 2,
@@ -62,17 +62,17 @@
         }
       }
     ],
-    "updated": "2026-12-21 23:00",
-    "pdf": "adv1797904693301.pdf",
+    "updated": "2026-12-22 04:00",
+    "pdf": "adv1797922478864.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-21T23:00:00-03:00",
-    "source_age_hours": 4.34,
+    "source_timestamp": "2026-12-22T04:00:00-03:00",
+    "source_age_hours": 0.05,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-22T03:20-03:00"
+    "checked_at": "2026-12-22T04:02-03:00"
   },
   "locations": {
     "montevideo_prado": {
