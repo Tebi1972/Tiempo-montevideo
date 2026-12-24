@@ -1,5 +1,5 @@
 {
-  "updated": "24/12/2026 06:20",
+  "updated": "24/12/2026 06:43",
   "current": {
     "temperature": 23.8,
     "station": "Prado",
@@ -22,19 +22,19 @@
     "level": "naranja",
     "phenomenon": "Tormentas muy fuertes y severas",
     "probability": "> 75%",
-    "start": "2026-12-24 05:30",
-    "end": "2026-12-24 08:30",
+    "start": "2026-12-24 06:15",
+    "end": "2026-12-24 09:15",
     "description": "El área será afectada por tormentas fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-    "zones": "Artigas : Colonia Palma.Canelones : San Antonio, San Bautista, San Ramón y Tala.Cerro Largo : Arachania, Arbolito, Arévalo, Barrio Hipodromo, Barrio La Vinchuca, Barrio López Benítez, Bañado de medina, Cerro de las Cuentas, Esperanza, Fraile Muerto, Getulio Vargas, La Pedrera, Lago Merín, Las Cañas, Melo, Plácido Rosas, Poblado Uruguay, Quebracho, Río Branco, Toledo y Tupambaé.Colonia : Florencio Sánchez, Miguelete y Ombúes de Lavalle.Durazno : Aguas Buenas, Baygorria, Blanquillo, Carlos Reyles, Carmen, Centenario, Durazno, Feliciano, La Paloma, Las Palmas, Ombúes de Oribe, Pueblo de Álvarez, Rossell y Rius, San Jorge, Santa Bernardina y Sarandí del Yí.Flores(Todo el departamento), Florida(Todo el departamento), Lavalleja : 19 de Junio, Aramendía, Blanes Viale, Colón, Estación Solís, Gaetán, Illescas, José Batlle y Ordoñez, José Pedro Varela, Mariscala, Pirarajá, Polanco Norte, Polanco Sur, Villa Serrana, Villa del Rosario y Zapicán.Paysandú : Beisso, Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Guichón, Lorenzo Geyres, Merinos, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro(Todo el departamento), Rocha : Cebollati, La Coronilla, Lascano y San Luis Al Medio.Salto : Albisu, Arapey, Belén, Campo de Todos, Colonia 18 de Julio, Colonia Itapebí, Constitución, Garibaldi, Itapebí, Salto, San Antonio, Saucedo, Termas del Arapey y Termas del Daymán.San José : Capurro, Juan Soler, Mal Abrigo, Rodríguez y San José de Mayo.Soriano : Agraciada, Cardona, Chacras de Dolores, Dolores, Egaña, José Enrique Rodó, Mercedes, Palmitas, Risso, Santa Catalina y Villa Soriano.Tacuarembó : Paso de los Toros y Rincón del Bonete.Treinta y Tres(Todo el departamento),",
+    "zones": "Artigas(Todo el departamento), Cerro Largo(Todo el departamento), Durazno : Aguas Buenas, Baygorria, Blanquillo, Carlos Reyles, Centenario, Feliciano, La Paloma, Las Palmas, Pueblo de Álvarez y San Jorge.Flores : Andresito.Florida : Cerro Chato.Paysandú(Todo el departamento), Río Negro : Algorta, Bellaco, El Ombú, Gartental, General Borges, Grecco, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rivera(Todo el departamento), Salto(Todo el departamento), Tacuarembó(Todo el departamento), Treinta y Tres : Arrocera Zapata, Arrozal Treinta y Tres, Cerro Chato, Isla Patrulla, Mendizábal, Rincón, Santa Clara de Olimar y Vergara.",
     "warnings": [
       {
         "level": "naranja",
         "phenomenon": "Tormentas muy fuertes y severas",
         "probability": "> 75%",
-        "start": "2026-12-24 05:30",
-        "end": "2026-12-24 08:30",
+        "start": "2026-12-24 06:15",
+        "end": "2026-12-24 09:15",
         "description": "El área será afectada por tormentas fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Artigas : Colonia Palma.Canelones : San Antonio, San Bautista, San Ramón y Tala.Cerro Largo : Arachania, Arbolito, Arévalo, Barrio Hipodromo, Barrio La Vinchuca, Barrio López Benítez, Bañado de medina, Cerro de las Cuentas, Esperanza, Fraile Muerto, Getulio Vargas, La Pedrera, Lago Merín, Las Cañas, Melo, Plácido Rosas, Poblado Uruguay, Quebracho, Río Branco, Toledo y Tupambaé.Colonia : Florencio Sánchez, Miguelete y Ombúes de Lavalle.Durazno : Aguas Buenas, Baygorria, Blanquillo, Carlos Reyles, Carmen, Centenario, Durazno, Feliciano, La Paloma, Las Palmas, Ombúes de Oribe, Pueblo de Álvarez, Rossell y Rius, San Jorge, Santa Bernardina y Sarandí del Yí.Flores(Todo el departamento), Florida(Todo el departamento), Lavalleja : 19 de Junio, Aramendía, Blanes Viale, Colón, Estación Solís, Gaetán, Illescas, José Batlle y Ordoñez, José Pedro Varela, Mariscala, Pirarajá, Polanco Norte, Polanco Sur, Villa Serrana, Villa del Rosario y Zapicán.Paysandú : Beisso, Casa Blanca, Cerro Chato, Chacras de Paysandú, Chapicuy, Colonia Nuevo Paysandú, Constancia, Esperanza, Gallinal, Guayabos, Guichón, Lorenzo Geyres, Merinos, Orgoroso, Paysandú, Piedras Coloradas, Porvenir, Quebracho y Termas de Guaviyú.Río Negro(Todo el departamento), Rocha : Cebollati, La Coronilla, Lascano y San Luis Al Medio.Salto : Albisu, Arapey, Belén, Campo de Todos, Colonia 18 de Julio, Colonia Itapebí, Constitución, Garibaldi, Itapebí, Salto, San Antonio, Saucedo, Termas del Arapey y Termas del Daymán.San José : Capurro, Juan Soler, Mal Abrigo, Rodríguez y San José de Mayo.Soriano : Agraciada, Cardona, Chacras de Dolores, Dolores, Egaña, José Enrique Rodó, Mercedes, Palmitas, Risso, Santa Catalina y Villa Soriano.Tacuarembó : Paso de los Toros y Rincón del Bonete.Treinta y Tres(Todo el departamento),",
+        "zones": "Artigas(Todo el departamento), Cerro Largo(Todo el departamento), Durazno : Aguas Buenas, Baygorria, Blanquillo, Carlos Reyles, Centenario, Feliciano, La Paloma, Las Palmas, Pueblo de Álvarez y San Jorge.Flores : Andresito.Florida : Cerro Chato.Paysandú(Todo el departamento), Río Negro : Algorta, Bellaco, El Ombú, Gartental, General Borges, Grecco, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rivera(Todo el departamento), Salto(Todo el departamento), Tacuarembó(Todo el departamento), Treinta y Tres : Arrocera Zapata, Arrozal Treinta y Tres, Cerro Chato, Isla Patrulla, Mendizábal, Rincón, Santa Clara de Olimar y Vergara.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 3,
@@ -48,27 +48,10 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-24 05:30",
-        "end": "2026-12-24 08:30",
+        "start": "2026-12-24 06:15",
+        "end": "2026-12-24 09:15",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Artigas : Baltasar Brum, Bella Unión, Cainsa, Coronado, Franquia, Mones Quintela, Portones de Hierro y Campodónico y Santa Rosa del Cuareim.Cerro Largo : Isidoro Noblía, Ramón Trigo y Tres Islas.Paysandú : Tambores.Salto : Biassini, Cerro de Vera, Lluveras, Puntas de Valentín y Rincón de Valentín.Tacuarembó : Achar, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, Curtina, Las Toscas, Piedra Sola y San Gregorio de Polanco.",
-        "risk": {
-          "riesgoViento": 1,
-          "riesgoLluvia": 2,
-          "riesgoTormenta": 2,
-          "riesgoVisibilidad": 1,
-          "riesgoCalor": 1,
-          "riesgoFrio": 1
-        }
-      },
-      {
-        "level": "amarilla",
-        "phenomenon": "Tormentas fuertes",
-        "probability": "> 75%",
-        "start": "2026-12-24 05:30",
-        "end": "2026-12-24 08:30",
-        "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Canelones : Aguas Corrientes, Atlántida, Barros Blancos, Camino del Andaluz y Ruta 84, Canelones, El Pinar, Empalme Olmos, Estación Atlántida, Estación La Floresta, Estación Pedrera, Jaureguiberry, Joaquín Suárez, Juanicó, La Floresta, La Paz, Las Piedras, Las Toscas, Los Cerrillos, Marindia, Migues, Montes, Neptunia, Pando, Parque del Plata, Pinamar - Pinepark, Progreso, Ruta 74, Salinas, San Jacinto, San Luis, Santa Rosa, Sauce, Soca, Toledo, Villa Aeroparque, Villa Crespo y San Andrés, Villa Felicidad y Villa San José.Colonia : Agraciada, Campana, Carmelo, Cerro Carmelo, Colonia Valdense, Colonia del Sacramento, Conchillas, El Semillero, Estanzuela, Gil, Juan Lacaze, La Paz, Los Pinos, Nueva Helvecia, Radial Conchillas, Rosario, Santa Ana y Tarariras.Lavalleja : La Coronilla, Minas, San Francisco de las Sierras y Solís de Mataojo.Maldonado : Aiguá, Bella Vista, Cerros Azules, El Edén, Gerona, Gregorio Aznárez, José Ignacio, Las Flores, Nueva Carrara, Pan de Azúcar, Parque Medina, Playa Hermosa, Playa Verde, Pueblo Solís y San Carlos.Rocha : 18 de Julio, 19 de Abril, Aguas Dulces, Arachania, Barra de Valizas, Barra del Chuy, Barrio Pereira, Barrio Torres, Cabo Polonio, Capacho, Castillos, Chuy, La Esmeralda, La Paloma, La Pedrera, Palmares de Castillos, Palmares de la Coronilla, Puente Valizas, Puerto de los Botes, Puimayen, Punta del Diablo, Rocha y Velazquez.San José : Ciudad del Plata, Ecilda Paullier, Kiyú-Ordeig, Libertad, Puntas de Valdez, Rafael Perazza y Villa María.",
+        "zones": "Canelones : San Ramón.Colonia : Agraciada, Campana, Carmelo, Cerro Carmelo, Conchillas, Florencio Sánchez, Gil, Miguelete, Ombúes de Lavalle, Radial Conchillas, Rosario y Tarariras.Durazno : Carmen, Durazno, Ombúes de Oribe, Rossell y Rius, Santa Bernardina y Sarandí del Yí.Flores(Todo el departamento), Florida : 25 de Mayo, Alejandro Gallinal, Capilla del Sauce, Cardal, Casupa, Chamizo, Florida, Fray Marcos, Goñi, La Cruz, Mendoza, Mendoza Chico, Nico Pérez, Reboledo, San Gabriel y Sarandí Grande.Lavalleja : 19 de Junio, Aramendía, Blanes Viale, Colón, Estación Solís, Gaetán, Illescas, José Batlle y Ordoñez, José Pedro Varela, La Coronilla, Mariscala, Minas, Pirarajá, Polanco Norte, Polanco Sur, Villa Serrana, Villa del Rosario y Zapicán.Maldonado : Aiguá y Los Talas.Río Negro : Fray Bentos y Los Arrayanes.Rocha : 18 de Julio, 19 de Abril, Aguas Dulces, Barra de Valizas, Barra del Chuy, Barrio Pereira, Barrio Torres, Cabo Polonio, Capacho, Castillos, Cebollati, Chuy, La Coronilla, La Esmeralda, Lascano, Palmares de Castillos, Palmares de la Coronilla, Puente Valizas, Puimayen, Punta del Diablo, Rocha, San Luis Al Medio y Velazquez.San José : Juan Soler y Mal Abrigo.Soriano : Agraciada, Cardona, Chacras de Dolores, Dolores, Egaña, José Enrique Rodó, Mercedes, Palmitas, Risso, Santa Catalina y Villa Soriano.Treinta y Tres : Ejido de Treinta y Tres, General Enrique Martínez, Maria Albina, Treinta y Tres, Valentines y Villa Sara.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 2,
@@ -79,17 +62,17 @@
         }
       }
     ],
-    "updated": "2026-12-24 05:25",
-    "pdf": "adv1798100581344.pdf",
+    "updated": "2026-12-24 06:15",
+    "pdf": "adv1798104007403.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-24T05:30:00-03:00",
-    "source_age_hours": 0.84,
+    "source_timestamp": "2026-12-24T06:15:00-03:00",
+    "source_age_hours": 0.47,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-24T06:20-03:00"
+    "checked_at": "2026-12-24T06:43-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -757,7 +740,7 @@
           "date": "Jueves 24",
           "min": "21",
           "max": "28",
-          "morning": "Nuboso y cubierto. Precipitaciones aisladas y baja probabilidad de tormentas. Neblinas y bancos de niebla.",
+          "morning": "Nuboso y cubierto. Precipitaciones y tormentas aisladas. Neblinas y bancos de niebla.",
           "evening": "Nuboso. Neblinas.",
           "wind": "SE al NW 10-30 km/h. Periodos de variables 10-20 km/h. NW al E 10-30 km/h.",
           "rain": "Precipitaciones"
@@ -1213,7 +1196,7 @@
           "date": "Jueves 24",
           "min": "22",
           "max": "24",
-          "morning": "Nuboso y cubierto. Precipitaciones aisladas y baja probabilidad de tormentas. Neblinas.",
+          "morning": "Nuboso y cubierto. Precipitaciones y tormentas aisladas. Neblinas.",
           "evening": "Nuboso y cubierto.",
           "wind": "Sector N 10-30 km/h. Periodos de variables 10-20 km/h. NW al NE 10-30 km/h.",
           "rain": "Precipitaciones"
@@ -1244,7 +1227,7 @@
       "date": "Jueves 24",
       "min": "21",
       "max": "28",
-      "morning": "Nuboso y cubierto. Precipitaciones aisladas y baja probabilidad de tormentas. Neblinas y bancos de niebla.",
+      "morning": "Nuboso y cubierto. Precipitaciones y tormentas aisladas. Neblinas y bancos de niebla.",
       "evening": "Nuboso. Neblinas.",
       "wind": "SE al NW 10-30 km/h. Periodos de variables 10-20 km/h. NW al E 10-30 km/h.",
       "rain": "Precipitaciones"
