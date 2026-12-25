@@ -22,19 +22,19 @@
     "level": "naranja",
     "phenomenon": "Tormentas muy fuertes y severas",
     "probability": "> 75%",
-    "start": "2026-12-25 15:00",
-    "end": "2026-12-25 19:00",
+    "start": "2026-12-25 18:20",
+    "end": "2026-12-25 21:00",
     "description": "El área será afectada por tormentas (puntualmente) fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-    "zones": "Cerro Largo(Todo el departamento), Colonia(Todo el departamento), Durazno(Todo el departamento), Flores(Todo el departamento), Florida : 25 de Mayo, Alejandro Gallinal, Capilla del Sauce, Cardal, Casupa, Cerro Chato, Florida, Goñi, Independencia, La Cruz, Mendoza Chico, Nico Pérez, Reboledo, San Gabriel y Sarandí Grande.Lavalleja : Illescas, José Batlle y Ordoñez, José Pedro Varela y Zapicán.Paysandú : Beisso, Guichón y Merinos.Río Negro : Algorta, Bellaco, El Ombú, Fray Bentos, Gartental, General Borges, Grecco, Los Arrayanes, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rocha : Cebollati.San José : Ecilda Paullier, Juan Soler, Mal Abrigo, Rafael Perazza y San José de Mayo.Soriano(Todo el departamento), Tacuarembó : Achar, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, Curtina, La Hilera, Las Toscas, Paso de los Toros, Piedra Sola, Pueblo de Barro, Punta de Carretera, Rincón del Bonete y San Gregorio de Polanco.Treinta y Tres(Todo el departamento),",
+    "zones": "Cerro Largo(Todo el departamento), Colonia : Agraciada.Durazno(Todo el departamento), Flores : Andresito, Cerro Colorado, Ismael Cortinas, Juan José Castro, La Casilla y Trinidad.Florida : Capilla del Sauce, Cerro Chato, Goñi, Nico Pérez y Sarandí Grande.Lavalleja : 19 de Junio, Aramendía, Illescas, José Batlle y Ordoñez, José Pedro Varela, Pirarajá y Zapicán.Río Negro : Bellaco, El Ombú, Fray Bentos, Gartental, General Borges, Grecco, Los Arrayanes, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rivera : Arroyo Blanco, Paso Hospital y Vichadero.Rocha : Cebollati, La Coronilla y Lascano.Soriano(Todo el departamento), Tacuarembó : Achar, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, La Hilera, Las Toscas, Paso de los Toros, Pueblo de Barro, Punta de Carretera, Rincón del Bonete y San Gregorio de Polanco.Treinta y Tres(Todo el departamento),",
     "warnings": [
       {
         "level": "naranja",
         "phenomenon": "Tormentas muy fuertes y severas",
         "probability": "> 75%",
-        "start": "2026-12-25 15:00",
-        "end": "2026-12-25 19:00",
+        "start": "2026-12-25 18:20",
+        "end": "2026-12-25 21:00",
         "description": "El área será afectada por tormentas (puntualmente) fuertes y/o severas.\n\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Cerro Largo(Todo el departamento), Colonia(Todo el departamento), Durazno(Todo el departamento), Flores(Todo el departamento), Florida : 25 de Mayo, Alejandro Gallinal, Capilla del Sauce, Cardal, Casupa, Cerro Chato, Florida, Goñi, Independencia, La Cruz, Mendoza Chico, Nico Pérez, Reboledo, San Gabriel y Sarandí Grande.Lavalleja : Illescas, José Batlle y Ordoñez, José Pedro Varela y Zapicán.Paysandú : Beisso, Guichón y Merinos.Río Negro : Algorta, Bellaco, El Ombú, Fray Bentos, Gartental, General Borges, Grecco, Los Arrayanes, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rocha : Cebollati.San José : Ecilda Paullier, Juan Soler, Mal Abrigo, Rafael Perazza y San José de Mayo.Soriano(Todo el departamento), Tacuarembó : Achar, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, Curtina, La Hilera, Las Toscas, Paso de los Toros, Piedra Sola, Pueblo de Barro, Punta de Carretera, Rincón del Bonete y San Gregorio de Polanco.Treinta y Tres(Todo el departamento),",
+        "zones": "Cerro Largo(Todo el departamento), Colonia : Agraciada.Durazno(Todo el departamento), Flores : Andresito, Cerro Colorado, Ismael Cortinas, Juan José Castro, La Casilla y Trinidad.Florida : Capilla del Sauce, Cerro Chato, Goñi, Nico Pérez y Sarandí Grande.Lavalleja : 19 de Junio, Aramendía, Illescas, José Batlle y Ordoñez, José Pedro Varela, Pirarajá y Zapicán.Río Negro : Bellaco, El Ombú, Fray Bentos, Gartental, General Borges, Grecco, Los Arrayanes, Menafra, Nuevo Berlín, Paso de los mellizos, Sarandí de Navarro, Tres Quintas, Villa María y Young.Rivera : Arroyo Blanco, Paso Hospital y Vichadero.Rocha : Cebollati, La Coronilla y Lascano.Soriano(Todo el departamento), Tacuarembó : Achar, Caraguata, Cerro Chato, Clara, Cuchilla de Peralta, La Hilera, Las Toscas, Paso de los Toros, Pueblo de Barro, Punta de Carretera, Rincón del Bonete y San Gregorio de Polanco.Treinta y Tres(Todo el departamento),",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 3,
@@ -48,10 +48,10 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-25 15:00",
-        "end": "2026-12-25 19:00",
+        "start": "2026-12-25 18:20",
+        "end": "2026-12-25 21:00",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Paysandú : Guayabos, Orgoroso, Piedras Coloradas y Tambores.Rivera : Amarillo, Arroyo Blanco, Cerrillada, Las Flores, Moirones y Paso Hospital.Tacuarembó : Ansina, Paso Bonilla, Pueblo de Arriba y Sauce de Batoví.",
+        "zones": "Paysandú : Beisso, Casa Blanca, Chacras de Paysandú, Esperanza, Guayabos, Guichón, Merinos, Orgoroso, Piedras Coloradas y Porvenir.Río Negro : Algorta.Rivera : Amarillo, Cerrillada, Cerro Pelado , La Puente , Las Flores y Moirones.Tacuarembó : Ansina, Curtina, Piedra Sola, Pueblo de Arriba y Sauce de Batoví.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 2,
@@ -65,10 +65,10 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-25 15:00",
-        "end": "2026-12-25 19:00",
+        "start": "2026-12-25 18:20",
+        "end": "2026-12-25 21:00",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Canelones : Aguas Corrientes, Canelones, San Antonio, San Ramón y Santa Lucía.Florida : 25 de Agosto, Chamizo, Fray Marcos y Mendoza.Lavalleja : 19 de Junio, Colón, Gaetán, Pirarajá y Polanco Norte.Rocha : La Coronilla.San José : Capurro, Kiyú-Ordeig, Libertad, Puntas de Valdez, Rodríguez y Villa María.",
+        "zones": "Colonia : Campana, Carmelo, Cerro Carmelo, Conchillas, Florencio Sánchez, Gil, Miguelete, Ombúes de Lavalle y Radial Conchillas.Florida : 25 de Mayo, Alejandro Gallinal, Casupa, Florida, La Cruz, Reboledo y San Gabriel.Lavalleja : Colón, Polanco Norte y Polanco Sur.Rocha : 18 de Julio, Chuy y San Luis Al Medio.San José : Mal Abrigo.Soriano : Cardona.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 2,
@@ -79,17 +79,17 @@
         }
       }
     ],
-    "updated": "2026-12-25 15:00",
-    "pdf": "adv1798221540777.pdf",
+    "updated": "2026-12-25 18:20",
+    "pdf": "adv1798233629765.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-25T15:00:00-03:00",
-    "source_age_hours": 3.34,
+    "source_timestamp": "2026-12-25T18:20:00-03:00",
+    "source_age_hours": 0.27,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-25T18:20-03:00"
+    "checked_at": "2026-12-25T18:36-03:00"
   },
   "locations": {
     "montevideo_prado": {
