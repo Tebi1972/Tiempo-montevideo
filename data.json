@@ -1,5 +1,5 @@
 {
-  "updated": "25/12/2026 18:20",
+  "updated": "25/12/2026 18:51",
   "current": {
     "temperature": 24.9,
     "station": "Prado",
@@ -83,13 +83,13 @@
     "pdf": "adv1798233629765.pdf",
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-25T18:20:00-03:00",
-    "source_age_hours": 0.27,
+    "source_age_hours": 0.52,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-25T18:36-03:00"
+    "checked_at": "2026-12-25T18:51-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -392,24 +392,24 @@
       "latitude": -33.2506,
       "longitude": -58.0692,
       "observation_time": "2026-12-25T18:00:00.000-03:00",
-      "condition": "rainy",
+      "condition": "cloudy",
       "condition_time": "2026-12-25T21:00:00Z",
-      "condition_source": "observed_dynamic_precipitation",
-      "present_weather": null,
-      "cloud_amount": "8 OKTAS",
+      "condition_source": "observed_dynamic_sky",
+      "present_weather": 11,
+      "cloud_amount": "cub",
       "cloud_types": [
-        "CUMULONIMBUS CAPILLATUS (OFTEN WITH AN ANVIL), WITH OR WITHOUT CUMULONIMBUS CALVUS, CUMULUS, STRATOCUMULUS, STRATUS OR PANNUS"
+        "1StSc250 6CuSc900 1CbSC 5AsNs"
       ],
-      "wind_speed_kmh": 8.0,
-      "wind_direction_deg": 105.0,
-      "visibility_km": null,
-      "humidity": 97.0,
-      "pressure_hpa": 999.8,
-      "dewpoint_c": 21.8,
-      "feels_like_c": 25.3,
+      "wind_speed_kmh": 11.0,
+      "wind_direction_deg": 70.0,
+      "visibility_km": 15.0,
+      "humidity": 93.0,
+      "pressure_hpa": 999.5,
+      "dewpoint_c": 21.2,
+      "feels_like_c": 24.4,
       "precipitation_recent_mm": 2.8,
       "observation_source": "inumet_dynamic",
-      "dynamic_station_id": 609,
+      "dynamic_station_id": 162,
       "forecast_zone": "SO"
     },
     "paysandu": {
