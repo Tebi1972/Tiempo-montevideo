@@ -1,5 +1,5 @@
 {
-  "updated": "25/12/2026 06:20",
+  "updated": "25/12/2026 06:45",
   "current": {
     "temperature": 22.0,
     "station": "Prado",
@@ -22,19 +22,19 @@
     "level": "naranja",
     "phenomenon": "Tormentas muy fuertes y severas",
     "probability": "> 75%",
-    "start": "2026-12-25 05:45",
-    "end": "2026-12-25 08:45",
+    "start": "2026-12-25 06:45",
+    "end": "2026-12-25 09:00",
     "description": "El área será afectada por tormentas (puntualmente) fuertes y/o severas.\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-    "zones": "Artigas : Baltasar Brum, Colonia Palma, Diego Lamas, Paso Campamento y Sequeira.Rivera : Lagos del Norte, Masoller, Paso Ataques y Tranqueras.Salto : Albisu, Arapey, Belén, Biassini, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo y Termas del Arapey.",
+    "zones": "Artigas(Todo el departamento), Rivera : Lagos del Norte, Masoller, Paso Ataques y Tranqueras.Salto : Albisu, Arapey, Belén, Biassini, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo y Termas del Arapey.",
     "warnings": [
       {
         "level": "naranja",
         "phenomenon": "Tormentas muy fuertes y severas",
         "probability": "> 75%",
-        "start": "2026-12-25 05:45",
-        "end": "2026-12-25 08:45",
+        "start": "2026-12-25 06:45",
+        "end": "2026-12-25 09:00",
         "description": "El área será afectada por tormentas (puntualmente) fuertes y/o severas.\nPodrán estar acompañadas por precipitaciones copiosas en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Artigas : Baltasar Brum, Colonia Palma, Diego Lamas, Paso Campamento y Sequeira.Rivera : Lagos del Norte, Masoller, Paso Ataques y Tranqueras.Salto : Albisu, Arapey, Belén, Biassini, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo y Termas del Arapey.",
+        "zones": "Artigas(Todo el departamento), Rivera : Lagos del Norte, Masoller, Paso Ataques y Tranqueras.Salto : Albisu, Arapey, Belén, Biassini, Cayetano, Colonia 18 de Julio, Colonia Itapebí, Constitución, Fernández, Garibaldi, Itapebí, Lluveras, Migliaro, Quintana, Rincón de Valentín, Salto, San Antonio, Sarandí de Arapey, Saucedo y Termas del Arapey.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -48,27 +48,10 @@
         "level": "amarilla",
         "phenomenon": "Tormentas fuertes",
         "probability": "> 75%",
-        "start": "2026-12-25 05:45",
-        "end": "2026-12-25 08:45",
+        "start": "2026-12-25 06:45",
+        "end": "2026-12-25 09:00",
         "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
         "zones": "Cerro Largo : Isidoro Noblía.Paysandú : Cerro Chato, Chapicuy, Gallinal, Lorenzo Geyres, Quebracho, Tambores y Termas de Guaviyú.Rivera : Amarillo, Arroyo Blanco, Cerrillada, Cerro Pelado , Cerros de la Calera, La Puente , Las Flores, Minas de Corrales, Moirones, Paso Hospital y Vichadero.Salto : Campo de Todos, Cerro de Vera, Puntas de Valentín y Termas del Daymán.Tacuarembó : Ansina, Arerungua, Balneario Iporá, Curtina, La Hilera, La Pedrera, Paso Bonilla, Paso del Cerro, Piedra Sola, Pueblo de Arriba, Pueblo de Barro, Punta de Carretera, Sauce de Batoví, Tacuarembó y Tambores.",
-        "risk": {
-          "riesgoViento": 1,
-          "riesgoLluvia": 2,
-          "riesgoTormenta": 2,
-          "riesgoVisibilidad": 1,
-          "riesgoCalor": 1,
-          "riesgoFrio": 1
-        }
-      },
-      {
-        "level": "amarilla",
-        "phenomenon": "Tormentas fuertes",
-        "probability": "> 75%",
-        "start": "2026-12-25 05:45",
-        "end": "2026-12-25 08:45",
-        "description": "El área será afectada por tormentas (puntualmente) fuertes.\n\nPodrán estar acompañadas por precipitaciones abundantes en cortos períodos, granizo, rachas de vientos muy fuertes e intensa actividad eléctrica.",
-        "zones": "Artigas : Bella Unión, Bernabé Rivera, Cainsa, Coronado, Franquia, Javier de Viana, Mones Quintela, Portones de Hierro y Campodónico, Santa Rosa del Cuareim, Tomás Gomensoro y Topador.",
         "risk": {
           "riesgoViento": 1,
           "riesgoLluvia": 1,
@@ -79,17 +62,17 @@
         }
       }
     ],
-    "updated": "2026-12-25 05:45",
-    "pdf": "adv1798188458577.pdf",
+    "updated": "2026-12-25 06:45",
+    "pdf": "adv1798191641700.pdf",
     "source": "inumet_alerta_object_v4",
-    "source_timestamp": "2026-12-25T05:45:00-03:00",
-    "source_age_hours": 0.59,
+    "source_timestamp": "2026-12-25T06:45:00-03:00",
+    "source_age_hours": 0.01,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-25T06:20-03:00"
+    "checked_at": "2026-12-25T06:45-03:00"
   },
   "locations": {
     "montevideo_prado": {
