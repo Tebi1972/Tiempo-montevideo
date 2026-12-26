@@ -1,5 +1,5 @@
 {
-  "updated": "25/12/2026 22:20",
+  "updated": "25/12/2026 22:58",
   "current": {
     "temperature": 23.2,
     "station": "Prado",
@@ -66,13 +66,13 @@
     "pdf": "adv1798244515653.pdf",
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-25T21:20:00-03:00",
-    "source_age_hours": 1.44,
+    "source_age_hours": 1.64,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-25T22:46-03:00"
+    "checked_at": "2026-12-25T22:58-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -596,13 +596,13 @@
       "present_weather": null,
       "cloud_amount": null,
       "cloud_types": [],
-      "wind_speed_kmh": 13.3,
+      "wind_speed_kmh": null,
       "wind_direction_deg": null,
       "visibility_km": null,
       "humidity": 98.0,
       "pressure_hpa": 1001.6,
       "dewpoint_c": 21.7,
-      "feels_like_c": 24.1,
+      "feels_like_c": null,
       "precipitation_recent_mm": null,
       "observation_source": "synop",
       "dynamic_station_id": null,
