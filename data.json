@@ -1,5 +1,5 @@
 {
-  "updated": "27/12/2026 22:20",
+  "updated": "27/12/2026 22:52",
   "current": {
     "temperature": 19.0,
     "station": "Prado",
@@ -25,12 +25,12 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_unverified",
     "source_timestamp": "2026-12-26T10:00:00-03:00",
-    "source_age_hours": 36.34,
+    "source_age_hours": 36.88,
     "message": "No se pudo confirmar la ausencia de advertencias con datos recientes."
   },
   "alert_check": {
     "ok": false,
-    "checked_at": "2026-12-27T22:20-03:00"
+    "checked_at": "2026-12-27T22:52-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -552,13 +552,13 @@
       "present_weather": null,
       "cloud_amount": null,
       "cloud_types": [],
-      "wind_speed_kmh": 13.3,
+      "wind_speed_kmh": null,
       "wind_direction_deg": null,
       "visibility_km": null,
       "humidity": 75.0,
       "pressure_hpa": 1018.2,
       "dewpoint_c": 12.1,
-      "feels_like_c": 14.5,
+      "feels_like_c": null,
       "precipitation_recent_mm": null,
       "observation_source": "synop",
       "dynamic_station_id": null,
