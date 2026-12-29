@@ -1,5 +1,5 @@
 {
-  "updated": "29/12/2026 16:21",
+  "updated": "29/12/2026 16:30",
   "current": {
     "temperature": 29.9,
     "station": "Prado",
@@ -49,13 +49,13 @@
     "pdf": "adv1798564802969.pdf",
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-29T14:20:00-03:00",
-    "source_age_hours": 2.03,
+    "source_age_hours": 2.18,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-29T16:21-03:00"
+    "checked_at": "2026-12-29T16:30-03:00"
   },
   "locations": {
     "montevideo_prado": {
@@ -225,22 +225,24 @@
       "latitude": -34.086325,
       "longitude": -56.18795,
       "observation_time": "2026-12-29T16:00:00.000-03:00",
-      "condition": "neutral",
+      "condition": "partly",
       "condition_time": null,
-      "condition_source": null,
-      "present_weather": null,
-      "cloud_amount": null,
-      "cloud_types": [],
-      "wind_speed_kmh": 15.0,
-      "wind_direction_deg": 2.0,
-      "visibility_km": null,
-      "humidity": 43.0,
-      "pressure_hpa": 1005.5,
-      "dewpoint_c": 17.7,
-      "feels_like_c": 32.1,
-      "precipitation_recent_mm": 0.0,
+      "condition_source": "observed_dynamic_sky",
+      "present_weather": 13,
+      "cloud_amount": "nub",
+      "cloud_types": [
+        "2cu700 1acas 3cics"
+      ],
+      "wind_speed_kmh": 13.0,
+      "wind_direction_deg": 360.0,
+      "visibility_km": 10.0,
+      "humidity": 46.0,
+      "pressure_hpa": 1005.6,
+      "dewpoint_c": 19.0,
+      "feels_like_c": 32.9,
+      "precipitation_recent_mm": null,
       "observation_source": "inumet_dynamic",
-      "dynamic_station_id": 1522,
+      "dynamic_station_id": 110,
       "forecast_zone": "C"
     },
     "laguna_del_sauce": {
