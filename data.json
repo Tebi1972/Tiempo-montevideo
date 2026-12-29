@@ -21,12 +21,12 @@
     "homepage_says_active": false,
     "source": "inumet_alerta_unverified",
     "source_timestamp": "2026-12-26T10:00:00-03:00",
-    "source_age_hours": 61.34,
+    "source_age_hours": 61.39,
     "message": "No se pudo confirmar la ausencia de advertencias con datos recientes."
   },
   "alert_check": {
     "ok": false,
-    "checked_at": "2026-12-28T23:20-03:00"
+    "checked_at": "2026-12-28T23:23-03:00"
   },
   "locations": {
     "montevideo_prado": {
