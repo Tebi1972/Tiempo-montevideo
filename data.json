@@ -1,5 +1,5 @@
 {
-  "updated": "30/12/2026 19:20",
+  "updated": "30/12/2026 19:37",
   "current": {
     "temperature": 16.0,
     "station": "Prado",
@@ -49,13 +49,13 @@
     "pdf": "adv1798664169910.pdf",
     "source": "inumet_alerta_object_v4",
     "source_timestamp": "2026-12-30T18:00:00-03:00",
-    "source_age_hours": 1.35,
+    "source_age_hours": 1.62,
     "homepage_says_active": false,
     "data_unavailable": false
   },
   "alert_check": {
     "ok": true,
-    "checked_at": "2026-12-30T19:20-03:00"
+    "checked_at": "2026-12-30T19:37-03:00"
   },
   "locations": {
     "montevideo_prado": {
